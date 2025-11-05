@@ -1,0 +1,7 @@
+Location,X,Y,RSRP_dBm,Bandwidth_Mbps,Retransmits
+bedroom,,,-95,9.17,14
+hall,2.0,12.0,-90,46.1,9
+kitchen,5.0,12.0,-88,26.4,6
+terrace,7.0,35.0,-85,41.8,4
+balcony,9.0,15.0,-83,54.0,2
+parking,14.0,8.0,-81,36.0,7
